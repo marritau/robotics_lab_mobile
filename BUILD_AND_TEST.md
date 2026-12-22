@@ -25,7 +25,7 @@ The root must be `base_footprint`. The arm must be connected by
 ## Runtime acceptance
 
 1. Start the complete experiment with `./run-full-lab.sh`.
-2. For diagnostics only, start `./run-lab.sh` and `./run-sitl.sh` in separate terminals.
+2. For diagnostics only, start `./run-lab.sh` and `./sitl-start.sh` in separate terminals.
 3. Check controllers:
 
    ```bash

@@ -42,6 +42,7 @@ src/mobile_manipulator_lab/
   worlds/lab_world.sdf                 deterministic test world
 run-lab.sh                              simulation launcher
 run-sitl.sh                             ArduPilot SITL/MAVProxy launcher
+sitl-start.sh                           assignment-compatible SITL entry point
 run-full-lab.sh                         complete one-command demonstration
 setup-dependencies.sh                   fetches pinned upstream dependencies
 wildthumper.parm                        Rover parameters from the course
@@ -131,7 +132,7 @@ bash ./run-lab.sh
 Terminal 2 - ArduPilot SITL and MAVProxy:
 
 ```bash
-bash ./run-sitl.sh
+bash ./sitl-start.sh
 ```
 
 Terminal 3 - arm demonstration:

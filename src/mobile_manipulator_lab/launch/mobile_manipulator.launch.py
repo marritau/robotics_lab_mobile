@@ -21,6 +21,7 @@ def generate_launch_description():
     rviz_path = os.path.join(package_share, "rviz", "mobile_manipulator.rviz")
 
     use_rviz = LaunchConfiguration("use_rviz")
+    gz_args = LaunchConfiguration("gz_args")
     robot_description = ParameterValue(
         Command(["xacro ", model_path, " controllers_file:=", controllers_path]),
         value_type=str,
@@ -30,7 +31,7 @@ def generate_launch_description():
         PythonLaunchDescriptionSource(
             os.path.join(ros_gz_share, "launch", "gz_sim.launch.py")
         ),
-        launch_arguments={"gz_args": f"-r -v 3 {world_path}"}.items(),
+        launch_arguments={"gz_args": gz_args}.items(),
     )
 
     state_publisher = Node(
@@ -82,6 +83,7 @@ def generate_launch_description():
 
     return LaunchDescription([
         DeclareLaunchArgument("use_rviz", default_value="true"),
+        DeclareLaunchArgument("gz_args", default_value=f"-r -v 3 {world_path}"),
         gazebo,
         bridge,
         state_publisher,

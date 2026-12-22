@@ -15,7 +15,7 @@ ros_pid=$!
 
 # Allow Gazebo to create the model and bind the JSON FDM socket first.
 sleep 12
-bash "${workspace_dir}/run-sitl.sh" &
+bash "${workspace_dir}/sitl-start.sh" &
 sitl_pid=$!
 
 wait "${ros_pid}" "${sitl_pid}"
