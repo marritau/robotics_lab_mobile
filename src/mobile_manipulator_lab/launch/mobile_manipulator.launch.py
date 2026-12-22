@@ -56,7 +56,11 @@ def generate_launch_description():
         package="ros_gz_bridge",
         executable="parameter_bridge",
         output="screen",
-        arguments=["/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock"],
+        arguments=[
+            "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+            "/platform_joint_states@sensor_msgs/msg/JointState[gz.msgs.Model",
+        ],
+        remappings=[("/platform_joint_states", "/joint_states")],
     )
 
     joint_state_broadcaster = Node(
