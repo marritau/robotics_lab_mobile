@@ -199,6 +199,10 @@ The action is `/manipulator_controller/follow_joint_trajectory`.
 
 Detailed checks are in [BUILD_AND_TEST.md](BUILD_AND_TEST.md).
 
+The submission report for Уразметова Маргарита, group ИПИИ, is available as
+[report/lab_report.pdf](report/lab_report.pdf). Its editable HTML source is
+[report/REPORT.html](report/REPORT.html).
+
 ## Cleanup after submission
 
 All project-generated data is contained in this repository directory. To free
